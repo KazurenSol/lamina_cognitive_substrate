@@ -130,3 +130,6 @@ def run():
 
     vis.close()
     gvis.close()
+
+if __name__ == "__main__":
+    run()
